@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rezalabs.github.io/loudmetry/sitemap.xml

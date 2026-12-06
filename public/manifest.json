@@ -1,0 +1,55 @@
+{
+  "id": "/loudmetry/",
+  "name": "Loudmetry",
+  "short_name": "Loudmetry",
+  "description": "Browser-based loudness meter for ITU-R BS.1770-5 integrated loudness, true peak, and loudness range.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/loudmetry/",
+  "scope": "/loudmetry/",
+  "display": "standalone",
+  "background_color": "#F2F4EF",
+  "theme_color": "#F2F4EF",
+  "categories": ["utilities", "music"],
+  "icons": [
+    {
+      "src": "/loudmetry/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/loudmetry/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/loudmetry/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/loudmetry/images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/loudmetry/images/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/loudmetry/images/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Loudness readings above a graph of short-term loudness with delivery target lines"
+    }
+  ]
+}

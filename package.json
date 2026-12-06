@@ -1,0 +1,58 @@
+{
+  "name": "loudmetry",
+  "version": "1.0.0",
+  "description": "Browser-based loudness meter for ITU-R BS.1770-5 integrated loudness, true peak, and loudness range.",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "RezaLabs",
+    "url": "https://rezalabs.com"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "build:static": "cross-env NEXT_PUBLIC_STATIC_EXPORT=true next build && node scripts/build-service-worker.mjs",
+    "dev": "next dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:css": "stylelint \"app/**/*.css\"",
+    "start": "next start",
+    "test": "node --test",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.4.6",
+    "prettier": "^3.8.3",
+    "stylelint": "^17.1.1",
+    "stylelint-config-standard": "^40.0.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "audio",
+    "lra",
+    "lufs",
+    "loudness",
+    "meter",
+    "pwa",
+    "true-peak"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rezalabs/loudmetry.git"
+  },
+  "homepage": "https://rezalabs.github.io/loudmetry/"
+}

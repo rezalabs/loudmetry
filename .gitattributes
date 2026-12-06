@@ -1,0 +1,6 @@
+# Store every text file with LF endings so a checkout does not depend on each
+# contributor's core.autocrlf setting.
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
